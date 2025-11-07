@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legal Information - Jassistant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: white;
+            min-height: 100vh;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .nav-tabs {
+            display: flex;
+            background-color: #f8f9fa;
+            border-bottom: 1px solid #dee2e6;
+        }
+        
+        .nav-tab {
+            flex: 1;
+            padding: 15px 20px;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+        
+        .nav-tab:hover {
+            background-color: #e9ecef;
+        }
+        
+        .nav-tab.active {
+            background-color: white;
+            border-bottom-color: #667eea;
+            color: #667eea;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            display: none;
+        }
+        
+        .section.active {
+            display: block;
+        }
+        
+        .section h2 {
+            color: #2c3e50;
+            font-size: 2em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #667eea;
+        }
+        
+        .section h3 {
+            color: #34495e;
+            font-size: 1.4em;
+            margin: 25px 0 15px 0;
+        }
+        
+        .section p {
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+        
+        .section ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        .section li {
+            margin-bottom: 8px;
+        }
+        
+        .highlight-box {
+            background-color: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .contact-info {
+            background-color: #e8f4f8;
+            border: 1px solid #bee5eb;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+        
+        .contact-info h3 {
+            color: #0c5460;
+            margin-top: 0;
+        }
+        
+        .contact-info a {
+            color: #0c5460;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .footer p {
+            margin-bottom: 10px;
+        }
+        
+        .email-link {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        
+        .email-link:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .nav-tabs {
+                flex-direction: column;
+            }
+            
+            .nav-tab {
+                border-bottom: 1px solid #dee2e6;
+                border-right: none;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Jassistant</h1>
+            <p>Legal Information & Policies</p>
+        </div>
+        
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="showSection('privacy')">Privacy Policy</button>
+            <button class="nav-tab" onclick="showSection('terms')">Terms of Service</button>
+            <button class="nav-tab" onclick="showSection('delete')">Delete Data</button>
+        </div>
+        
+        <div class="content">
+            <!-- Privacy Policy Section -->
+            <div id="privacy" class="section active">
+                <h2>Privacy Policy</h2>
+                
+                <p><strong>Last updated:</strong> November 8, 2025</p>
+                
+                <h3>Information We Collect</h3>
+                <p>Jassistant does not collect, store, or share any personal user data beyond what is required for its operation on Facebook Messenger. Any data received is used solely to provide responses within the chat and is not shared with third parties.</p>
+                
+                <h3>How We Use Your Information</h3>
+                <p>Any data received through Facebook Messenger is used exclusively to:</p>
+                <ul>
+                    <li>Process your messages and provide relevant responses</li>
+                    <li>Maintain conversation context during your session</li>
+                    <li>Improve our service quality</li>
+                </ul>
+                
+                <h3>Data Sharing</h3>
+                <p>We do not share, sell, or distribute your personal information to any third parties. Your data remains private and secure within our systems.</p>
+                
+                <h3>Data Security</h3>
+                <p>We implement appropriate security measures to protect your information against unauthorized access, alteration, disclosure, or destruction.</p>
+                
+                <div class="contact-info">
+                    <h3>Contact Us</h3>
+                    <p>If you have questions about this Privacy Policy, please contact us at:</p>
+                    <p><a href="/cdn-cgi/l/email-protection#e786948e868994898697948f889394a7808a868e8bc984888a" class="email-link"><span class="__cf_email__" data-cfemail="19786a7078776a7778696a71766d6a597e74787075377a7674">[email&#160;protected]</span></a></p>
+                </div>
+            </div>
+            
+            <!-- Terms of Service Section -->
+            <div id="terms" class="section">
+                <h2>Terms of Service</h2>
+                
+                <p><strong>Last updated:</strong> November 8, 2025</p>
+                
+                <h3>Acceptance of Terms</h3>
+                <p>By using Jassistant, you agree to be bound by these Terms of Service. If you do not agree to these terms, please do not use our service.</p>
+                
+                <h3>Service Description</h3>
+                <p>Jassistant is an AI-powered assistant service that operates through Facebook Messenger to provide helpful responses and assistance to users.</p>
+                
+                <h3>User Responsibilities</h3>
+                <p>When using Jassistant, you agree to:</p>
+                <ul>
+                    <li>Use the service only for lawful purposes</li>
+                    <li>Not attempt to harm, abuse, or disrupt the service</li>
+                    <li>Not use the service to send spam or malicious content</li>
+                    <li>Respect the privacy of other users</li>
+                </ul>
+                
+                <h3>Service Availability</h3>
+                <p>While we strive to provide continuous service, we do not guarantee uninterrupted access. The service may be temporarily unavailable due to maintenance, updates, or technical issues.</p>
+                
+                <h3>Limitation of Liability</h3>
+                <p>Jassistant is provided "as is" without warranties of any kind. We are not liable for any indirect, incidental, or consequential damages resulting from your use of the service.</p>
+                
+                <h3>Changes to Terms</h3>
+                <p>We reserve the right to modify these terms at any time. Users will be notified of significant changes through the service interface.</p>
+                
+                <div class="contact-info">
+                    <h3>Questions About Terms</h3>
+                    <p>For questions about these Terms of Service, contact us at:</p>
+                    <p><a href="/cdn-cgi/l/email-protection#8feefce6eee1fce1eefffce7e0fbfccfe8e2eee6e3a1ece0e2" class="email-link"><span class="__cf_email__" data-cfemail="ec8d9f858d829f828d9c9f8483989fac8b818d8580c28f8381">[email&#160;protected]</span></a></p>
+                </div>
+            </div>
+            
+            <!-- Delete Data Section -->
+            <div id="delete" class="section">
+                <h2>Data Deletion</h2>
+                
+                <p><strong>Last updated:</strong> November 8, 2025</p>
+                
+                <div class="highlight-box">
+                    <h3>Your Data Rights</h3>
+                    <p>Under GDPR and other privacy regulations, you have the right to request deletion of your personal data. Jassistant respects your privacy and provides mechanisms to delete your data.</p>
+                </div>
+                
+                <h3>What Data We Store</h3>
+                <p>Jassistant minimizes data collection and only stores:</p>
+                <ul>
+                    <li>Current conversation context (temporary, cleared after session ends)</li>
+                    <li>Basic interaction logs for service improvement (anonymized)</li>
+                    <li>No personal identifying information beyond what Facebook Messenger provides</li>
+                </ul>
+                
+                <h3>How to Request Data Deletion</h3>
+                <p>To request deletion of your data, you can:</p>
+                <ul>
+                    <li>Send an email to: <a href="/cdn-cgi/l/email-protection#5435273d353a273a3524273c3b2027143339353d387a373b39" class="email-link"><span class="__cf_email__" data-cfemail="2e4f5d474f405d404f5e5d46415a5d6e49434f4742004d4143">[email&#160;protected]</span></a></li>
+                    <li>Include your Facebook Messenger username or identifier in the request</li>
+                    <li>Specify what data you want deleted (all data, specific conversations, etc.)</li>
+                </ul>
+                
+                <h3>Automatic Data Clearing</h3>
+                <p>Jassistant automatically clears conversation data when:</p>
+                <ul>
+                    <li>A chat session ends (typically within 24 hours)</li>
+                    <li>You disconnect or stop using the service</li>
+                    <li>Facebook Messenger removes the conversation</li>
+                </ul>
+                
+                <h3>What Happens After Deletion Request</h3>
+                <p>When you request data deletion:</p>
+                <ul>
+                    <li>We will process your request within 30 days</li>
+                    <li>All your conversation data will be permanently deleted</li>
+                    <li>Anonymized data for statistical purposes may be retained</li>
+                    <li>You will receive confirmation when deletion is complete</li>
+                </ul>
+                
+                <h3>Facebook Data</h3>
+                <p>Remember that Facebook Messenger also stores your messages. To completely remove all traces, you may need to also delete your Facebook messages or use Facebook's data management tools.</p>
+                
+                <div class="contact-info">
+                    <h3>Data Deletion Requests</h3>
+                    <p>For data deletion requests or questions about your data, contact us at:</p>
+                    <p><a href="/cdn-cgi/l/email-protection#3756445e565944595647445f58434477505a565e5b1954585a" class="email-link"><span class="__cf_email__" data-cfemail="8cedffe5ede2ffe2edfcffe4e3f8ffccebe1ede5e0a2efe3e1">[email&#160;protected]</span></a></p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2025 Jassistant. All rights reserved.</p>
+            <p>For any legal inquiries: <a href="/cdn-cgi/l/email-protection#1776647e767964797667647f78636457707a767e7b3974787a" class="email-link"><span class="__cf_email__" data-cfemail="ff9e8c969e918c919e8f8c97908b8cbf98929e9693d19c9092">[email&#160;protected]</span></a></p>
+        </div>
+    </div>
+    
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        function showSection(sectionId) {
+            // Hide all sections
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section => {
+                section.classList.remove('active');
+            });
+            
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            // Show selected section
+            document.getElementById(sectionId).classList.add('active');
+            
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
